@@ -1,13 +1,13 @@
 @font-face {
   font-family: "Cabinet Grotesk";
-  src: url("https://www.dropbox.com/scl/fi/uj86xhuqqo5uvc3ibn2fp/CabinetGrotesk-Regular.woff2?rlkey=1fgv1gai5stz3yreaqbix4znq&st=wdran8w7&raw=1") format("woff2");
+  src: url("https://raw.githubusercontent.com/linstantraiteur64-rgb/fonts/2979bcbb6f3f882a038fba2c5fe5abed83f5df8a/CabinetGrotesk-Regular.woff2") format("woff2");
   font-weight: 400;
   font-style: normal;
 }
 
 @font-face {
   font-family: "Cabinet Grotesk";
-  src: url("https://www.dropbox.com/scl/fi/kocbknyoigeow6hcj4jj1/CabinetGrotesk-Black.woff2?rlkey=arvtul8smusdj010vaow4t2ah&st=zq0h8q56&raw=1") format("woff2");
+  src: url("https://raw.githubusercontent.com/linstantraiteur64-rgb/fonts/2979bcbb6f3f882a038fba2c5fe5abed83f5df8a/CabinetGrotesk-Black.woff2") format("woff2");
   font-weight: 900;
   font-style: normal;
 }
